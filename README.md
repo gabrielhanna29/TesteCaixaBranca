@@ -698,11 +698,11 @@ A taxa de aprovação não representa uma medição de cobertura estrutural comp
 
 ## 17.1 Testes do Código Original
 
-![Testes do código original](./evidencias/testes_original.png)
+![Testes do código original](./evidencias/teste_original.png)
 
 ## 17.2 Testes do Código Revisado
 
-![Testes do código revisado](./evidencias/testes_revisado.png)
+![Testes do código revisado](./evidencias/teste_revisado.png)
 
 ## 17.3 Falha no Gerenciamento de Arquivos
 
