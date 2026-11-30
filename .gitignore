@@ -1,0 +1,8 @@
+# Arquivos compilados do Java
+*.class
+
+# Arquivos de movimentacoes gerados pelos testes
+movimentacoes.txt
+
+# Arquivos temporarios do Excel
+~$*.xlsx
